@@ -1,0 +1,102 @@
+{
+  "Day 1": {
+    "Breakfast": [
+      "Grapes",
+      "Butter"
+    ],
+    "Dinner": [
+      "Chicken Breast",
+      "Quinoa",
+      "Broccoli",
+      "Grapes"
+    ],
+    "Snack": [
+      "Strawberry"
+    ]
+  },
+  "Day 2": {
+    "Breakfast": [
+      "Oats"
+    ],
+    "Lunch": [
+      "Pork Chop",
+      "Rice",
+      "Spinach",
+      "Apple"
+    ],
+    "Snack": [
+      "Coffee",
+      "Nuts"
+    ]
+  },
+  "Day 3": {
+    "Breakfast": [
+      "Green Tea"
+    ],
+    "Dinner": [
+      "Fish",
+      "Bread",
+      "Tomato",
+      "Apple"
+    ],
+    "Snack": [
+      "Water"
+    ]
+  },
+  "Day 4": {
+    "Breakfast": [
+      "Chips"
+    ],
+    "Lunch": [
+      "Fish",
+      "Pasta",
+      "Tomato",
+      "Apple"
+    ],
+    "Snack": [
+      "Milk"
+    ]
+  },
+  "Day 5": {
+    "Breakfast": [
+      "Popcorn"
+    ],
+    "Lunch": [
+      "Mutton",
+      "Pasta",
+      "Potato",
+      "Strawberry"
+    ],
+    "Snack": [
+      "Apple"
+    ]
+  },
+  "Day 6": {
+    "Breakfast": [
+      "Yogurt"
+    ],
+    "Lunch": [
+      "Eggs",
+      "Pasta",
+      "Tomato",
+      "Apple"
+    ],
+    "Snack": [
+      "Orange"
+    ]
+  },
+  "Day 7": {
+    "Breakfast": [
+      "Banana"
+    ],
+    "Lunch": [
+      "Fish",
+      "Quinoa",
+      "Carrot",
+      "Apple"
+    ],
+    "Snack": [
+      "Cheese"
+    ]
+  }
+}

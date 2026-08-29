@@ -1,0 +1,127 @@
+{
+  "week": {
+    "Day 1": {
+      "Lunch": [
+        "Fish",
+        "Quinoa",
+        "Tomato",
+        "Strawberry"
+      ],
+      "Dinner": [
+        "Fish",
+        "Pasta",
+        "Tomato",
+        "Strawberry"
+      ],
+      "Snack": [
+        "Green Tea"
+      ]
+    },
+    "Day 2": {
+      "Lunch": [
+        "Chicken Breast",
+        "Quinoa",
+        "Tomato",
+        "Apple"
+      ],
+      "Dinner": [
+        "Mutton",
+        "Quinoa",
+        "Carrot",
+        "Banana"
+      ],
+      "Snack": [
+        "Yogurt"
+      ]
+    },
+    "Day 3": {
+      "Lunch": [
+        "Pork Chop",
+        "Quinoa",
+        "Tomato",
+        "Strawberry"
+      ],
+      "Dinner": [
+        "Mutton",
+        "Rice",
+        "Spinach",
+        "Apple"
+      ],
+      "Snack": [
+        "Oats"
+      ]
+    },
+    "Day 4": {
+      "Breakfast": [
+        "Milk"
+      ],
+      "Lunch": [
+        "Chicken Breast",
+        "Quinoa",
+        "Tomato",
+        "Strawberry"
+      ],
+      "Dinner": [
+        "Mutton",
+        "Quinoa",
+        "Broccoli",
+        "Apple"
+      ],
+      "Snack": [
+        "Orange Juice"
+      ]
+    },
+    "Day 5": {
+      "Lunch": [
+        "Eggs",
+        "Pasta",
+        "Broccoli",
+        "Apple"
+      ],
+      "Snack": [
+        "Apple"
+      ],
+      "Dinner": [
+        "Fish",
+        "Bread",
+        "Tomato",
+        "Orange"
+      ]
+    },
+    "Day 6": {
+      "Lunch": [
+        "Mutton",
+        "Quinoa",
+        "Carrot",
+        "Strawberry"
+      ],
+      "Dinner": [
+        "Mutton",
+        "Quinoa",
+        "Tomato",
+        "Grapes"
+      ],
+      "Snack": [
+        "Coffee"
+      ]
+    },
+    "Day 7": {
+      "Lunch": [
+        "Mutton",
+        "Quinoa",
+        "Tomato",
+        "Strawberry"
+      ],
+      "Snack": [
+        "Nuts"
+      ],
+      "Dinner": [
+        "Mutton",
+        "Quinoa",
+        "Potato",
+        "Strawberry"
+      ]
+    }
+  },
+  "fitness": 0.685533209314739
+}

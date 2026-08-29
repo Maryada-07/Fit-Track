@@ -1,0 +1,124 @@
+{
+  "Day 1": {
+    "Lunch": [
+      "Mutton",
+      "Quinoa",
+      "Carrot",
+      "Apple"
+    ],
+    "Dinner": [
+      "Mutton",
+      "Quinoa",
+      "Spinach",
+      "Apple"
+    ],
+    "Snack": [
+      "Orange Juice"
+    ]
+  },
+  "Day 2": {
+    "Lunch": [
+      "Pork Chop",
+      "Quinoa",
+      "Tomato",
+      "Strawberry"
+    ],
+    "Dinner": [
+      "Eggs",
+      "Quinoa",
+      "Tomato",
+      "Apple"
+    ],
+    "Snack": [
+      "Yogurt"
+    ]
+  },
+  "Day 3": {
+    "Lunch": [
+      "Mutton",
+      "Quinoa",
+      "Broccoli",
+      "Grapes"
+    ],
+    "Dinner": [
+      "Mutton",
+      "Bread",
+      "Broccoli",
+      "Apple"
+    ],
+    "Snack": [
+      "Oats"
+    ]
+  },
+  "Day 4": {
+    "Breakfast": [
+      "Milk"
+    ],
+    "Lunch": [
+      "Mutton",
+      "Rice",
+      "Broccoli",
+      "Apple"
+    ],
+    "Dinner": [
+      "Chicken Breast",
+      "Quinoa",
+      "Tomato",
+      "Apple"
+    ],
+    "Snack": [
+      "Green Tea"
+    ]
+  },
+  "Day 5": {
+    "Lunch": [
+      "Fish",
+      "Pasta",
+      "Potato",
+      "Apple"
+    ],
+    "Snack": [
+      "Nuts"
+    ],
+    "Dinner": [
+      "Mutton",
+      "Quinoa",
+      "Tomato",
+      "Apple"
+    ]
+  },
+  "Day 6": {
+    "Lunch": [
+      "Chicken Breast",
+      "Quinoa",
+      "Tomato",
+      "Orange"
+    ],
+    "Dinner": [
+      "Mutton",
+      "Quinoa",
+      "Broccoli",
+      "Strawberry"
+    ],
+    "Snack": [
+      "Coffee"
+    ]
+  },
+  "Day 7": {
+    "Lunch": [
+      "Chicken Breast",
+      "Quinoa",
+      "Tomato",
+      "Strawberry"
+    ],
+    "Snack": [
+      "Banana"
+    ],
+    "Dinner": [
+      "Mutton",
+      "Quinoa",
+      "Carrot",
+      "Strawberry"
+    ]
+  }
+}

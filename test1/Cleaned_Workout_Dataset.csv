@@ -1,0 +1,825 @@
+Name,Category,Intensity,Duration,bmi_min,bmi_max,equipment,muscle_group,Calories_Burned
+Burpees,cardio,3,12,20.1,34.6,none,full body,172
+Bench Press,strength,3,15,23.0,36.1,gym,chest,270
+Jumping Jacks,cardio,2,10,19.8,30.7,none,full body,50
+Deadlifts,strength,3,15,21.3,38.4,gym,back,270
+Lunges,strength,2,12,22.5,31.0,none,legs,108
+Push Ups,strength,2,10,20.7,33.3,none,chest,90
+Jump Rope,cardio,3,8,23.4,37.2,rope,full body,124
+Bicep Curls,strength,2,12,18.5,27.3,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,22.7,33.0,none,core,96
+Yoga Stretch,flexibility,1,20,17.9,29.4,none,full body,60
+Tricep Dips,strength,2,10,21.6,34.2,bench,arms,85
+Squats,strength,2,10,23.1,38.5,none,legs,90
+Resistance Band Rows,strength,2,15,19.6,28.7,resistance band,back,135
+Shoulder Press,strength,3,15,22.2,36.9,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,20.6,33.5,none,back,30
+Burpees,cardio,3,8,21.5,33.7,none,full body,115
+Bench Press,strength,3,15,23.8,38.3,gym,chest,270
+Jumping Jacks,cardio,1,5,22.1,31.2,none,full body,40
+Deadlifts,strength,2,12,19.5,33.1,gym,back,144
+Lunges,strength,2,15,20.3,31.9,none,legs,135
+Push Ups,strength,2,10,17.9,29.5,none,chest,90
+Jump Rope,cardio,3,12,21.7,37.8,rope,full body,187
+Tricep Dips,strength,2,15,19.3,31.1,bench,arms,128
+Squats,strength,2,10,20.8,31.3,none,legs,90
+Resistance Band Rows,strength,1,8,15.9,27.4,resistance band,back,72
+Shoulder Press,strength,2,12,23.0,34.2,dumbbells,shoulders,114
+Cat-Cow Pose,flexibility,1,10,21.3,34.8,none,back,30
+Burpees,cardio,3,10,20.2,31.8,none,full body,144
+Bench Press,strength,3,15,22.4,33.7,gym,chest,270
+Jumping Jacks,cardio,2,10,18.7,29.4,none,full body,50
+Deadlifts,strength,3,15,22.0,37.2,gym,back,270
+Lunges,strength,2,12,19.7,34.1,none,legs,108
+Push Ups,strength,2,8,16.8,29.0,none,chest,72
+Jump Rope,cardio,3,8,23.1,36.7,rope,full body,124
+Bicep Curls,strength,2,12,20.0,32.8,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,19.4,30.6,none,core,96
+Yoga Stretch,flexibility,1,20,17.7,29.8,none,full body,60
+Tricep Dips,strength,2,10,22.0,33.5,bench,arms,85
+Squats,strength,3,15,23.1,38.0,none,legs,135
+Resistance Band Rows,strength,2,12,22.0,34.9,resistance band,back,108
+Shoulder Press,strength,2,10,21.5,33.2,dumbbells,shoulders,95
+Cat-Cow Pose,flexibility,1,10,20.7,33.7,none,back,30
+Burpees,cardio,3,12,22.4,34.8,none,full body,172
+Bench Press,strength,3,15,20.9,31.7,gym,chest,270
+Jumping Jacks,cardio,2,10,17.2,28.9,none,full body,50
+Deadlifts,strength,2,12,19.6,33.0,gym,back,144
+Lunges,strength,2,15,23.4,36.2,none,legs,135
+Push Ups,strength,2,10,22.5,33.7,none,chest,90
+Jump Rope,cardio,3,12,20.2,32.5,rope,full body,187
+Tricep Dips,strength,2,15,18.8,32.1,bench,arms,128
+Squats,strength,2,10,17.7,28.9,none,legs,90
+Resistance Band Rows,strength,1,8,21.8,33.0,resistance band,back,72
+Shoulder Press,strength,2,12,22.3,36.5,dumbbells,shoulders,114
+Cat-Cow Pose,flexibility,1,10,20.4,34.0,none,back,30
+Burpees,cardio,3,8,21.7,34.1,none,full body,115
+Bench Press,strength,3,15,22.2,34.4,gym,chest,270
+Jumping Jacks,cardio,1,5,18.6,29.1,none,full body,40
+Deadlifts,strength,2,12,21.4,33.3,gym,back,144
+Lunges,strength,2,15,20.1,33.0,none,legs,135
+Push Ups,strength,2,10,19.4,31.8,none,chest,90
+Jump Rope,cardio,3,12,18.3,29.9,rope,full body,187
+Bicep Curls,strength,1,5,23.1,38.2,dumbbells,arms,36
+Mountain Climbers,cardio,2,10,15.8,27.9,none,core,80
+Yoga Stretch,flexibility,1,20,22.5,34.8,none,full body,60
+Tricep Dips,strength,2,15,19.7,31.8,bench,arms,128
+Squats,strength,3,15,18.3,30.8,none,legs,135
+Resistance Band Rows,strength,2,12,20.3,33.4,resistance band,back,108
+Shoulder Press,strength,2,10,21.4,33.7,dumbbells,shoulders,95
+Cat-Cow Pose,flexibility,1,10,21.8,34.5,none,back,30
+Burpees,cardio,3,12,22.7,35.9,none,full body,172
+Bench Press,strength,3,15,23.9,38.0,gym,chest,270
+Jumping Jacks,cardio,2,10,19.7,29.3,none,full body,50
+Deadlifts,strength,3,15,21.8,36.7,gym,back,270
+Lunges,strength,2,12,22.6,35.9,none,legs,108
+Push Ups,strength,2,10,18.9,31.4,none,chest,90
+Jump Rope,cardio,3,8,22.4,37.5,rope,full body,124
+Bicep Curls,strength,2,12,15.5,29.0,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,22.6,34.2,none,core,96
+Yoga Stretch,flexibility,1,20,20.2,32.0,none,full body,60
+Tricep Dips,strength,2,10,21.9,33.3,bench,arms,85
+Squats,strength,2,10,23.3,37.7,none,legs,90
+Resistance Band Rows,strength,2,15,19.8,28.5,resistance band,back,135
+Shoulder Press,strength,3,15,21.1,36.8,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,22.0,34.3,none,back,30
+Burpees,cardio,3,8,22.3,36.1,none,full body,115
+Bench Press,strength,3,15,23.5,37.2,gym,chest,270
+Jumping Jacks,cardio,1,5,20.5,31.1,none,full body,40
+Deadlifts,strength,2,12,18.9,29.5,gym,back,144
+Lunges,strength,2,15,21.3,34.7,none,legs,135
+Push Ups,strength,2,10,22.1,34.5,none,chest,90
+Jump Rope,cardio,3,12,18.7,31.2,rope,full body,187
+Tricep Dips,strength,2,15,20.2,32.9,bench,arms,128
+Squats,strength,2,10,16.8,28.3,none,legs,90
+Resistance Band Rows,strength,1,8,23.3,36.5,resistance band,back,72
+Shoulder Press,strength,2,12,22.8,35.6,dumbbells,shoulders,114
+Cat-Cow Pose,flexibility,1,10,21.5,34.7,none,back,30
+Burpees,cardio,3,10,23.2,38.0,none,full body,144
+Bench Press,strength,3,15,22.1,35.0,gym,chest,270
+Jumping Jacks,cardio,2,10,20.0,32.6,none,full body,50
+Deadlifts,strength,3,15,19.9,30.9,gym,back,270
+Lunges,strength,2,12,18.7,28.2,none,legs,108
+Push Ups,strength,2,8,20.6,31.1,none,chest,72
+Jump Rope,cardio,3,8,21.4,34.5,rope,full body,124
+Bicep Curls,strength,2,12,23.0,35.8,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,22.1,35.7,none,core,96
+Yoga Stretch,flexibility,1,20,19.2,30.8,none,full body,60
+Tricep Dips,strength,2,10,20.3,33.2,bench,arms,85
+Squats,strength,2,10,22.5,33.9,none,legs,90
+Resistance Band Rows,strength,2,15,18.6,31.0,resistance band,back,135
+Shoulder Press,strength,3,15,20.6,35.7,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,19.7,29.6,none,back,30
+Burpees,cardio,3,12,22.0,33.5,none,full body,172
+Bench Press,strength,3,15,23.7,36.6,gym,chest,270
+Jumping Jacks,cardio,2,10,20.8,33.4,none,full body,50
+Deadlifts,strength,3,15,18.8,28.7,gym,back,270
+Lunges,strength,2,12,21.9,34.9,none,legs,108
+Push Ups,strength,2,10,17.5,29.1,none,chest,90
+Jump Rope,cardio,3,12,19.4,30.3,rope,full body,187
+Tricep Dips,strength,2,15,21.1,33.6,bench,arms,128
+Squats,strength,2,10,18.5,30.1,none,legs,90
+Resistance Band Rows,strength,1,8,15.6,27.2,resistance band,back,72
+Shoulder Press,strength,2,12,23.3,36.8,dumbbells,shoulders,114
+Cat-Cow Pose,flexibility,1,10,17.2,29.3,none,back,30
+Burpees,cardio,3,8,21.6,33.1,none,full body,115
+Bench Press,strength,3,15,22.7,36.1,gym,chest,270
+Jumping Jacks,cardio,1,5,20.2,32.2,none,full body,40
+Deadlifts,strength,2,12,19.1,32.8,gym,back,144
+Lunges,strength,2,15,23.0,37.1,none,legs,135
+Push Ups,strength,2,10,21.5,34.0,none,chest,90
+Jump Rope,cardio,3,12,20.5,33.6,rope,full body,187
+Bicep Curls,strength,1,5,23.7,37.8,dumbbells,arms,36
+Mountain Climbers,cardio,2,10,17.4,28.9,none,core,80
+Yoga Stretch,flexibility,1,20,20.1,32.4,none,full body,60
+Tricep Dips,strength,2,15,19.5,31.7,bench,arms,128
+Squats,strength,3,15,18.2,29.8,none,legs,135
+Resistance Band Rows,strength,2,12,20.8,33.7,resistance band,back,108
+Shoulder Press,strength,2,10,21.0,33.2,dumbbells,shoulders,95
+Cat-Cow Pose,flexibility,1,10,22.3,35.0,none,back,30
+Burpees,cardio,3,12,23.1,36.3,none,full body,172
+Bench Press,strength,3,15,21.4,32.8,gym,chest,270
+Jumping Jacks,cardio,2,10,19.6,32.1,none,full body,50
+Deadlifts,strength,3,15,18.3,29.7,gym,back,270
+Lunges,strength,2,12,22.7,33.8,none,legs,108
+Push Ups,strength,2,10,20.9,33.0,none,chest,90
+Jump Rope,cardio,3,8,23.2,36.9,rope,full body,124
+Bicep Curls,strength,2,12,21.6,34.1,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,20.5,32.4,none,core,96
+Yoga Stretch,flexibility,1,20,21.9,33.6,none,full body,60
+Tricep Dips,strength,2,10,23.4,38.2,bench,arms,85
+Squats,strength,2,10,18.6,30.7,none,legs,90
+Resistance Band Rows,strength,2,15,23.0,35.1,resistance band,back,135
+Shoulder Press,strength,3,15,21.7,35.9,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,22.2,33.7,none,back,30
+Burpees,cardio,3,8,22.0,34.3,none,full body,115
+Bench Press,strength,3,15,20.4,33.2,gym,chest,270
+Jumping Jacks,cardio,1,5,19.0,28.8,none,full body,40
+Deadlifts,strength,2,12,18.0,30.5,gym,back,144
+Lunges,strength,2,15,21.6,34.9,none,legs,135
+Push Ups,strength,2,10,20.2,31.4,none,chest,90
+Jump Rope,cardio,3,12,19.3,33.2,rope,full body,187
+Tricep Dips,strength,2,15,20.6,32.7,bench,arms,128
+Squats,strength,3,15,23.4,38.6,none,legs,135
+Resistance Band Rows,strength,2,12,20.6,31.7,resistance band,back,108
+Shoulder Press,strength,2,10,18.7,29.5,dumbbells,shoulders,95
+Cat-Cow Pose,flexibility,1,10,23.3,35.2,none,back,30
+Burpees,cardio,3,12,21.9,34.4,none,full body,172
+Bench Press,strength,3,15,22.5,35.3,gym,chest,270
+Jumping Jacks,cardio,2,10,19.9,31.5,none,full body,50
+Deadlifts,strength,3,15,21.9,37.3,gym,back,270
+Lunges,strength,2,12,18.4,30.0,none,legs,108
+Push Ups,strength,2,10,20.4,32.5,none,chest,90
+Jump Rope,cardio,3,8,23.5,37.8,rope,full body,124
+Bicep Curls,strength,2,12,22.9,34.8,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,20.8,33.9,none,core,96
+Yoga Stretch,flexibility,1,20,20.8,34.0,none,full body,60
+Tricep Dips,strength,2,10,21.4,33.5,bench,arms,85
+Squats,strength,2,10,21.8,32.5,none,legs,90
+Resistance Band Rows,strength,2,15,18.7,29.1,resistance band,back,135
+Shoulder Press,strength,3,15,20.3,36.1,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,21.4,33.8,none,back,30
+Burpees,cardio,3,8,23.1,37.0,none,full body,115
+Bench Press,strength,3,15,21.9,32.9,gym,chest,270
+Jumping Jacks,cardio,1,5,18.1,27.8,none,full body,40
+Deadlifts,strength,2,12,23.0,35.3,gym,back,144
+Lunges,strength,2,15,22.3,35.4,none,legs,135
+Push Ups,strength,2,10,19.1,31.6,none,chest,90
+Jump Rope,cardio,3,12,20.9,32.8,rope,full body,187
+Tricep Dips,strength,2,15,18.7,30.3,bench,arms,128
+Squats,strength,2,10,22.6,35.0,none,legs,90
+Resistance Band Rows,strength,1,8,21.9,32.6,resistance band,back,72
+Shoulder Press,strength,2,12,19.4,30.2,dumbbells,shoulders,114
+Cat-Cow Pose,flexibility,1,10,22.1,33.9,none,back,30
+Burpees,cardio,3,10,22.7,35.2,none,full body,144
+Bench Press,strength,3,15,23.6,37.6,gym,chest,270
+Jumping Jacks,cardio,2,10,20.3,32.4,none,full body,50
+Deadlifts,strength,3,15,18.2,30.0,gym,back,270
+Lunges,strength,2,12,21.0,32.3,none,legs,108
+Push Ups,strength,2,8,19.9,32.5,none,chest,72
+Jump Rope,cardio,3,8,21.6,35.6,rope,full body,124
+Bicep Curls,strength,2,12,15.7,27.5,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,22.5,34.6,none,core,96
+Yoga Stretch,flexibility,1,20,20.5,33.4,none,full body,60
+Tricep Dips,strength,2,10,19.2,31.1,bench,arms,85
+Squats,strength,2,10,21.9,34.1,none,legs,90
+Resistance Band Rows,strength,2,15,23.3,36.9,resistance band,back,135
+Shoulder Press,strength,3,15,22.5,35.1,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,21.1,33.6,none,back,30
+Burpees,cardio,3,8,20.4,32.1,none,full body,115
+Bench Press,strength,3,15,22.3,33.9,gym,chest,270
+Jumping Jacks,cardio,1,5,19.4,29.0,none,full body,40
+Deadlifts,strength,2,12,20.2,33.7,gym,back,144
+Lunges,strength,2,15,23.2,36.0,none,legs,135
+Push Ups,strength,2,10,20.0,31.3,none,chest,90
+Jump Rope,cardio,3,12,21.0,34.3,rope,full body,187
+Tricep Dips,strength,2,15,22.2,34.0,bench,arms,128
+Squats,strength,3,15,21.6,34.6,none,legs,135
+Resistance Band Rows,strength,2,12,17.5,28.0,resistance band,back,108
+Shoulder Press,strength,2,10,22.9,36.4,dumbbells,shoulders,95
+Cat-Cow Pose,flexibility,1,10,23.0,35.4,none,back,30
+Burpees,cardio,3,12,20.6,32.2,none,full body,172
+Bench Press,strength,3,15,21.8,33.0,gym,chest,270
+Jumping Jacks,cardio,2,10,18.4,29.8,none,full body,50
+Deadlifts,strength,3,15,22.2,35.6,gym,back,270
+Lunges,strength,2,12,20.7,32.9,none,legs,108
+Push Ups,strength,2,10,18.1,31.0,none,chest,90
+Jump Rope,cardio,3,8,23.7,37.7,rope,full body,124
+Bicep Curls,strength,2,12,18.3,29.7,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,16.7,27.9,none,core,96
+Yoga Stretch,flexibility,1,20,22.2,34.5,none,full body,60
+Tricep Dips,strength,2,10,21.7,33.4,bench,arms,85
+Squats,strength,2,10,19.9,30.4,none,legs,90
+Resistance Band Rows,strength,2,15,22.8,35.5,resistance band,back,135
+Shoulder Press,strength,3,15,20.0,33.5,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,20.3,33.1,none,back,30
+Burpees,cardio,3,8,22.2,34.9,none,full body,115
+Bench Press,strength,3,15,23.3,37.5,gym,chest,270
+Jumping Jacks,cardio,1,5,19.3,30.1,none,full body,40
+Deadlifts,strength,2,12,18.4,29.2,gym,back,144
+Lunges,strength,2,15,21.1,33.5,none,legs,135
+Push Ups,strength,2,10,22.4,33.8,none,chest,90
+Jump Rope,cardio,3,12,19.0,31.5,rope,full body,187
+Tricep Dips,strength,2,15,21.3,32.9,bench,arms,128
+Squats,strength,2,10,17.3,29.0,none,legs,90
+Resistance Band Rows,strength,1,8,23.2,37.1,resistance band,back,72
+Shoulder Press,strength,2,12,22.7,35.9,dumbbells,shoulders,114
+Cat-Cow Pose,flexibility,1,10,20.8,33.6,none,back,30
+Burpees,cardio,3,10,21.9,33.0,none,full body,144
+Bench Press,strength,3,15,22.0,35.1,gym,chest,270
+Jumping Jacks,cardio,2,10,20.6,32.9,none,full body,50
+Deadlifts,strength,3,15,19.1,30.4,gym,back,270
+Lunges,strength,2,12,18.0,29.5,none,legs,108
+Push Ups,strength,2,8,20.4,31.7,none,chest,72
+Jump Rope,cardio,3,8,21.9,36.2,rope,full body,124
+Bicep Curls,strength,2,12,21.7,34.3,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,22.3,33.5,none,core,96
+Yoga Stretch,flexibility,1,20,20.0,31.9,none,full body,60
+Tricep Dips,strength,2,10,21.9,33.8,bench,arms,85
+Squats,strength,2,10,22.1,34.5,none,legs,90
+Resistance Band Rows,strength,2,15,18.8,30.6,resistance band,back,135
+Shoulder Press,strength,3,15,20.7,35.3,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,21.7,33.9,none,back,30
+Burpees,cardio,3,8,22.6,35.5,none,full body,115
+Bench Press,strength,3,15,22.8,33.7,gym,chest,270
+Jumping Jacks,cardio,1,5,19.7,30.0,none,full body,40
+Deadlifts,strength,2,12,20.0,32.9,gym,back,144
+Lunges,strength,2,15,23.5,37.6,none,legs,135
+Push Ups,strength,2,10,21.6,33.3,none,chest,90
+Jump Rope,cardio,3,12,22.8,35.7,rope,full body,187
+Tricep Dips,strength,2,15,20.5,31.6,bench,arms,128
+Squats,strength,2,10,18.1,29.8,none,legs,90
+Resistance Band Rows,strength,1,8,22.4,34.8,resistance band,back,72
+Shoulder Press,strength,2,12,23.5,36.0,dumbbells,shoulders,114
+Cat-Cow Pose,flexibility,1,10,21.9,34.7,none,back,30
+Burpees,cardio,3,10,20.3,32.6,none,full body,144
+Bench Press,strength,3,15,23.2,37.3,gym,chest,270
+Jumping Jacks,cardio,2,10,19.1,29.6,none,full body,50
+Deadlifts,strength,3,15,18.9,30.1,gym,back,270
+Lunges,strength,2,12,21.2,34.4,none,legs,108
+Push Ups,strength,2,10,20.8,33.1,none,chest,90
+Jump Rope,cardio,3,8,22.3,37.0,rope,full body,124
+Bicep Curls,strength,2,12,18.1,30.0,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,22.2,33.4,none,core,96
+Yoga Stretch,flexibility,1,20,20.9,33.7,none,full body,60
+Tricep Dips,strength,2,10,21.0,32.7,bench,arms,85
+Squats,strength,2,10,22.4,33.1,none,legs,90
+Resistance Band Rows,strength,2,15,18.3,29.7,resistance band,back,135
+Shoulder Press,strength,3,15,20.8,34.7,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,21.3,34.0,none,back,30
+Burpees,cardio,3,8,21.5,34.0,none,full body,115
+Bench Press,strength,3,15,22.1,33.8,gym,chest,270
+Jumping Jacks,cardio,2,10,19.4,30.5,none,full body,50
+Deadlifts,strength,3,15,21.3,35.7,gym,back,270
+Lunges,strength,2,12,20.5,33.2,none,legs,108
+Push Ups,strength,2,10,18.9,31.0,none,chest,90
+Jump Rope,cardio,3,12,20.8,33.7,rope,full body,187
+Bicep Curls,strength,2,12,21.9,34.5,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,19.7,31.2,none,core,96
+Yoga Stretch,flexibility,1,20,22.3,34.6,none,full body,60
+Tricep Dips,strength,2,10,20.8,32.4,bench,arms,85
+Squats,strength,2,10,21.5,33.4,none,legs,90
+Resistance Band Rows,strength,2,15,23.1,36.0,resistance band,back,135
+Shoulder Press,strength,3,15,21.6,34.9,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,20.7,33.1,none,back,30
+Burpees,cardio,3,8,22.0,35.0,none,full body,115
+Bench Press,strength,3,15,22.5,33.5,gym,chest,270
+Jumping Jacks,cardio,1,5,19.1,29.2,none,full body,40
+Deadlifts,strength,2,12,21.7,34.9,gym,back,144
+Lunges,strength,2,15,20.8,33.1,none,legs,135
+Push Ups,strength,2,10,21.3,33.5,none,chest,90
+Jump Rope,cardio,3,8,21.9,34.3,rope,full body,124
+Tricep Dips,strength,2,15,20.9,32.7,bench,arms,128
+Squats,strength,3,15,22.3,35.2,none,legs,135
+Resistance Band Rows,strength,2,12,21.1,32.9,resistance band,back,108
+Shoulder Press,strength,2,10,19.8,31.0,dumbbells,shoulders,95
+Cat-Cow Pose,flexibility,1,10,21.5,34.3,none,back,30
+Burpees,cardio,3,12,22.4,35.4,none,full body,172
+Jumping Jacks,cardio,2,10,19.6,31.0,none,full body,50
+Deadlifts,strength,3,15,20.9,33.7,gym,back,270
+Lunges,strength,2,12,22.4,34.8,none,legs,108
+Push Ups,strength,2,10,20.1,31.2,none,chest,90
+Jump Rope,cardio,3,8,23.0,36.0,rope,full body,124
+Bicep Curls,strength,2,12,22.7,34.7,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,21.1,32.2,none,core,96
+Yoga Stretch,flexibility,1,20,21.0,33.5,none,full body,60
+Tricep Dips,strength,2,10,20.7,32.4,bench,arms,85
+Squats,strength,2,10,21.7,33.2,none,legs,90
+Resistance Band Rows,strength,2,15,19.4,30.2,resistance band,back,135
+Shoulder Press,strength,3,15,21.9,35.7,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,20.2,32.7,none,back,30
+Burpees,cardio,3,8,22.7,35.2,none,full body,115
+Bench Press,strength,3,15,22.0,33.6,gym,chest,270
+Jumping Jacks,cardio,1,5,18.7,29.1,none,full body,40
+Deadlifts,strength,2,12,20.4,32.7,gym,back,144
+Lunges,strength,2,15,23.1,36.4,none,legs,135
+Push Ups,strength,2,10,19.4,30.8,none,chest,90
+Jump Rope,cardio,3,12,19.2,31.2,rope,full body,187
+Tricep Dips,strength,2,15,22.3,34.0,bench,arms,128
+Squats,strength,2,10,18.5,29.7,none,legs,90
+Resistance Band Rows,strength,1,8,23.6,36.3,resistance band,back,72
+Shoulder Press,strength,2,12,21.8,34.5,dumbbells,shoulders,114
+Cat-Cow Pose,flexibility,1,10,20.9,33.8,none,back,30
+Burpees,cardio,3,10,20.6,32.3,none,full body,144
+Bench Press,strength,3,15,23.1,37.1,gym,chest,270
+Jumping Jacks,cardio,2,10,19.0,29.7,none,full body,50
+Deadlifts,strength,3,15,22.3,36.0,gym,back,270
+Lunges,strength,2,12,21.5,33.8,none,legs,108
+Push Ups,strength,2,8,20.5,31.9,none,chest,72
+Jump Rope,cardio,3,8,21.4,35.3,rope,full body,124
+Bicep Curls,strength,2,12,18.6,29.5,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,22.4,33.9,none,core,96
+Yoga Stretch,flexibility,1,20,20.7,33.5,none,full body,60
+Tricep Dips,strength,2,10,21.2,33.2,bench,arms,85
+Squats,strength,2,10,21.1,32.7,none,legs,90
+Resistance Band Rows,strength,2,15,18.6,29.4,resistance band,back,135
+Shoulder Press,strength,3,15,20.4,33.8,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,22.5,35.1,none,back,30
+Burpees,cardio,3,8,22.3,34.7,none,full body,115
+Bench Press,strength,3,15,22.9,34.2,gym,chest,270
+Jumping Jacks,cardio,1,5,19.2,29.8,none,full body,40
+Deadlifts,strength,2,12,18.5,30.1,gym,back,144
+Lunges,strength,2,15,22.0,34.7,none,legs,135
+Push Ups,strength,2,10,20.9,33.4,none,chest,90
+Jump Rope,cardio,3,12,22.2,35.0,rope,full body,187
+Tricep Dips,strength,2,15,20.7,31.4,bench,arms,128
+Squats,strength,2,10,21.3,33.1,none,legs,90
+Resistance Band Rows,strength,1,8,23.0,35.9,resistance band,back,72
+Shoulder Press,strength,2,12,22.6,35.8,dumbbells,shoulders,114
+Cat-Cow Pose,flexibility,1,10,20.5,33.0,none,back,30
+Burpees,cardio,3,10,20.2,32.8,none,full body,144
+Bench Press,strength,3,15,21.4,33.3,gym,chest,270
+Jumping Jacks,cardio,2,10,19.5,31.1,none,full body,50
+Deadlifts,strength,3,15,22.1,35.5,gym,back,270
+Lunges,strength,2,12,18.8,30.0,none,legs,108
+Push Ups,strength,2,10,20.3,31.5,none,chest,90
+Jump Rope,cardio,3,8,23.3,37.1,rope,full body,124
+Bicep Curls,strength,2,12,21.8,34.6,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,20.0,31.8,none,core,96
+Yoga Stretch,flexibility,1,20,21.1,33.2,none,full body,60
+Tricep Dips,strength,2,10,21.5,33.1,bench,arms,85
+Squats,strength,2,10,22.3,34.8,none,legs,90
+Resistance Band Rows,strength,2,15,19.2,30.0,resistance band,back,135
+Shoulder Press,strength,3,15,21.7,34.6,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,20.0,32.8,none,back,30
+Burpees,cardio,3,8,22.1,35.3,none,full body,115
+Bench Press,strength,3,15,22.3,35.1,gym,chest,270
+Jumping Jacks,cardio,2,10,19.7,31.3,none,full body,50
+Deadlifts,strength,3,15,21.2,33.9,gym,back,270
+Lunges,strength,2,12,20.9,33.4,none,legs,108
+Push Ups,strength,2,10,21.0,33.5,none,chest,90
+Jump Rope,cardio,3,8,20.5,32.6,rope,full body,124
+Bicep Curls,strength,2,12,19.8,31.0,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,21.4,33.0,none,core,96
+Yoga Stretch,flexibility,1,20,22.4,34.8,none,full body,60
+Tricep Dips,strength,2,10,20.2,31.5,bench,arms,85
+Squats,strength,2,10,22.8,35.0,none,legs,90
+Resistance Band Rows,strength,2,15,20.0,31.0,resistance band,back,135
+Shoulder Press,strength,3,15,22.6,34.9,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,20.1,32.6,none,back,30
+Burpees,cardio,3,8,22.7,35.5,none,full body,115
+Bench Press,strength,3,15,22.5,34.7,gym,chest,270
+Jumping Jacks,cardio,2,10,19.3,30.8,none,full body,50
+Deadlifts,strength,2,12,21.7,34.0,gym,back,144
+Lunges,strength,2,15,20.5,32.9,none,legs,135
+Push Ups,strength,2,10,21.1,33.3,none,chest,90
+Jump Rope,cardio,3,12,19.9,31.7,rope,full body,187
+Tricep Dips,strength,2,15,20.7,32.8,bench,arms,128
+Squats,strength,2,10,21.4,33.2,none,legs,90
+Resistance Band Rows,strength,1,8,18.8,29.2,resistance band,back,72
+Shoulder Press,strength,2,12,22.0,34.3,dumbbells,shoulders,114
+Cat-Cow Pose,flexibility,1,10,21.2,33.4,none,back,30
+Burpees,cardio,3,10,22.4,34.8,none,full body,144
+Bench Press,strength,3,15,22.9,35.1,gym,chest,270
+Jumping Jacks,cardio,1,5,19.0,30.2,none,full body,40
+Deadlifts,strength,3,15,21.3,34.2,gym,back,270
+Lunges,strength,2,12,20.6,33.1,none,legs,108
+Push Ups,strength,2,10,21.5,33.7,none,chest,90
+Jump Rope,cardio,3,8,23.1,36.0,rope,full body,124
+Bicep Curls,strength,2,12,20.3,32.5,dumbbells,arms,108
+Mountain Climbers,cardio,3,10,21.0,32.3,none,core,96
+Yoga Stretch,flexibility,1,20,21.7,33.9,none,full body,60
+Tricep Dips,strength,2,10,22.2,34.6,bench,arms,85
+Squats,strength,2,10,20.7,32.2,none,legs,90
+Resistance Band Rows,strength,2,15,22.4,34.3,resistance band,back,135
+Shoulder Press,strength,3,15,21.8,33.9,dumbbells,shoulders,142
+Cat-Cow Pose,flexibility,1,10,20.5,32.7,none,back,30
+Burpees,cardio,3,8,22.8,35.6,none,full body,115
+Bench Press,strength,3,15,22.1,34.0,gym,chest,270
+Jumping Jacks,cardio,2,10,19.6,31.2,none,full body,50
+Deadlifts,strength,2,12,21.5,33.7,gym,back,144
+Lunges,strength,2,15,22.2,34.5,none,legs,135
+Jump Rope,cardio,3,12,21.9,34.2,rope,full body,187
+Tricep Dips,strength,2,15,20.3,31.4,bench,arms,128
+Squats,strength,2,10,21.1,32.8,none,legs,90
+Resistance Band Rows,strength,1,8,19.7,30.3,resistance band,back,72
+Shoulder Press,strength,2,12,21.5,34.0,dumbbells,shoulders,114
+Cat-Cow Pose,flexibility,1,10,20.9,33.5,none,back,30
+Burpees,cardio,3,10,21.7,33.9,none,full body,144
+Windshield Wipers - Beginner,flexibility,1,20,20.2,24.4,dumbbells,shoulders,100
+Butt Kicks - Beginner,strength,1,15,20.6,25.2,resistance band,chest,75
+Bicycle Crunches - Advanced,strength,3,20,21.1,25.6,gym,back,160
+V-Ups - Advanced,strength,3,10,21.7,26.3,none,legs,70
+Crunches - Beginner,cardio,1,5,20.5,24.2,gym,shoulders,40
+Windshield Wipers - Intermediate,strength,2,15,20.3,23.6,resistance band,back,120
+Burpees - Advanced,strength,3,15,20.6,24.4,dumbbells,arms,90
+Bicep Curls - Intermediate,flexibility,2,10,20.9,24.0,dumbbells,legs,40
+Windshield Wipers - Intermediate,flexibility,2,10,20.8,24.5,dumbbells,shoulders,40
+Squats - Beginner,flexibility,1,5,21.4,25.0,gym,chest,25
+Overhead Press - Beginner,flexibility,1,5,21.8,26.2,resistance band,shoulders,40
+Butt Kicks - Beginner,strength,1,10,21.1,26.1,dumbbells,legs,50
+Child's Pose - Advanced,flexibility,3,15,20.1,23.3,resistance band,chest,60
+Cat-Cow Stretch - Beginner,strength,1,15,21.6,24.6,resistance band,full body,90
+Bear Crawl - Advanced,strength,3,20,20.8,23.8,dumbbells,legs,80
+Resistance Band Rows - Beginner,cardio,1,15,20.6,24.1,resistance band,arms,75
+Push Ups - Intermediate,strength,2,5,21.5,25.8,none,core,30
+Chest Fly - Advanced,flexibility,3,15,20.2,24.5,dumbbells,shoulders,90
+Hammer Curls - Advanced,flexibility,3,15,20.9,24.1,resistance band,back,60
+Crunches - Beginner,strength,1,5,22.0,25.7,gym,core,25
+Lateral Raises - Intermediate,cardio,2,15,20.3,24.4,resistance band,core,90
+Step Ups - Intermediate,cardio,2,10,21.4,25.5,dumbbells,arms,60
+Fire Hydrants - Beginner,cardio,1,15,21.9,26.1,resistance band,chest,90
+Plank Jacks - Beginner,flexibility,1,20,20.7,24.4,resistance band,shoulders,120
+Glute Bridge - Advanced,flexibility,3,20,21.5,25.6,gym,chest,120
+Leg Raises - Advanced,strength,3,5,20.1,23.9,gym,back,40
+Plank - Advanced,flexibility,3,5,21.8,25.3,none,full body,40
+Child's Pose - Intermediate,cardio,2,10,21.6,24.8,dumbbells,core,70
+Lunges - Intermediate,strength,2,20,21.9,26.6,dumbbells,legs,140
+Sit Ups - Advanced,cardio,3,5,20.5,23.9,none,chest,35
+Cat-Cow Stretch - Beginner,flexibility,1,10,21.8,25.2,gym,legs,60
+Bird Dog - Intermediate,strength,2,15,21.6,24.8,none,back,120
+Tricep Dips - Intermediate,flexibility,2,15,21.7,25.8,none,core,105
+Push Ups - Advanced,flexibility,3,5,21.6,25.3,resistance band,shoulders,40
+Resistance Band Rows - Intermediate,flexibility,2,20,21.2,24.7,dumbbells,arms,120
+Front Raises - Intermediate,flexibility,2,20,20.0,23.4,dumbbells,full body,120
+Jumping Jacks - Intermediate,cardio,2,10,21.7,26.3,resistance band,shoulders,50
+Tricep Dips - Beginner,cardio,1,5,20.1,24.0,resistance band,back,25
+Arnold Press - Intermediate,strength,2,15,22.0,26.6,none,chest,60
+Jump Rope - Advanced,strength,3,15,20.2,23.3,dumbbells,core,120
+Overhead Press - Intermediate,strength,2,20,20.7,25.3,gym,shoulders,120
+Resistance Band Rows - Intermediate,cardio,2,20,21.2,24.4,none,chest,140
+Cat-Cow Stretch - Advanced,flexibility,3,5,20.9,23.9,none,legs,30
+Child's Pose - Beginner,flexibility,1,10,21.4,25.2,none,back,50
+Child's Pose - Intermediate,strength,2,10,20.8,24.1,dumbbells,core,60
+Wall Sit - Beginner,strength,1,10,21.4,24.8,resistance band,shoulders,40
+Inchworm - Intermediate,flexibility,2,10,20.4,25.1,none,shoulders,80
+Leg Raises - Intermediate,cardio,2,20,20.3,25.1,resistance band,full body,160
+Leg Raises - Advanced,cardio,3,10,21.6,26.5,none,shoulders,80
+Bear Crawl - Advanced,cardio,3,20,20.2,24.3,none,legs,120
+Mountain Climbers - Intermediate,flexibility,2,10,20.2,23.8,none,chest,70
+Box Jumps - Beginner,cardio,1,10,21.8,25.6,gym,shoulders,60
+Russian Twists - Advanced,cardio,3,5,22.0,26.5,dumbbells,shoulders,20
+Fire Hydrants - Intermediate,cardio,2,20,20.8,24.7,dumbbells,back,120
+Reverse Crunches - Advanced,flexibility,3,5,20.4,25.2,resistance band,legs,30
+Overhead Press - Advanced,cardio,3,5,20.8,23.9,none,back,35
+Lunges - Intermediate,cardio,2,20,20.9,24.3,none,chest,80
+Skaters - Intermediate,flexibility,2,20,20.8,25.8,dumbbells,full body,120
+High Knees - Intermediate,flexibility,2,5,20.8,25.0,resistance band,core,25
+Push Ups - Advanced,strength,3,10,21.3,25.1,dumbbells,shoulders,40
+Chest Fly - Beginner,strength,1,20,20.3,23.4,gym,arms,140
+Superman - Advanced,flexibility,3,20,20.5,25.3,dumbbells,arms,80
+Cat-Cow Stretch - Advanced,cardio,3,20,20.7,25.6,dumbbells,legs,80
+Bear Crawl - Intermediate,strength,2,20,21.1,25.6,resistance band,shoulders,160
+Lunges - Advanced,flexibility,3,10,20.1,24.4,resistance band,shoulders,40
+Mountain Climbers - Advanced,strength,3,20,20.8,24.4,gym,full body,80
+Plank - Intermediate,strength,2,10,21.9,25.5,dumbbells,legs,60
+Downward Dog - Advanced,flexibility,3,20,21.1,24.6,dumbbells,legs,160
+Push Ups - Beginner,strength,1,15,20.8,25.0,gym,core,75
+Butt Kicks - Intermediate,flexibility,2,10,20.6,25.4,none,chest,80
+Bicep Curls - Advanced,strength,3,20,20.5,25.0,dumbbells,legs,120
+Sumo Squats - Intermediate,cardio,2,20,22.0,25.5,resistance band,chest,160
+Front Raises - Intermediate,flexibility,2,20,21.4,25.3,none,full body,80
+Mountain Climbers - Beginner,strength,1,10,21.3,24.4,resistance band,arms,50
+Plank Jacks - Advanced,strength,3,5,20.1,23.8,dumbbells,shoulders,25
+Deadlifts - Advanced,cardio,3,20,20.7,25.4,dumbbells,chest,120
+Glute Bridge - Beginner,flexibility,1,5,21.8,26.3,dumbbells,shoulders,30
+V-Ups - Beginner,strength,1,5,21.8,25.6,dumbbells,arms,20
+Plank Jacks - Advanced,strength,3,15,20.3,23.7,dumbbells,back,60
+Burpees - Advanced,cardio,3,10,20.8,25.5,gym,shoulders,50
+Step Ups - Advanced,flexibility,3,10,21.3,25.2,dumbbells,arms,50
+Side Plank - Beginner,flexibility,1,10,20.7,24.4,gym,shoulders,40
+Sumo Squats - Advanced,flexibility,3,20,20.8,24.3,none,legs,80
+Reverse Crunches - Intermediate,cardio,2,5,21.5,25.9,gym,shoulders,35
+Flutter Kicks - Beginner,flexibility,1,5,20.2,24.8,resistance band,back,20
+Bicep Curls - Beginner,flexibility,1,15,20.0,24.0,resistance band,legs,120
+Pull Ups - Intermediate,flexibility,2,5,21.4,25.5,none,shoulders,30
+Squats - Intermediate,strength,2,15,21.8,25.1,none,shoulders,120
+Jumping Jacks - Advanced,flexibility,3,15,21.1,24.9,none,legs,120
+Toe Touches - Intermediate,strength,2,15,20.6,24.9,gym,legs,105
+Spiderman Plank - Intermediate,flexibility,2,15,21.9,26.6,dumbbells,chest,105
+Pull Ups - Advanced,cardio,3,20,21.1,25.8,gym,shoulders,100
+Skaters - Intermediate,flexibility,2,15,20.3,24.9,none,back,60
+Glute Bridge - Intermediate,strength,2,5,21.2,25.0,dumbbells,core,25
+Lunges - Advanced,flexibility,3,10,21.0,24.0,resistance band,core,60
+Tricep Dips - Intermediate,cardio,2,5,20.4,23.4,gym,back,20
+Bench Press - Advanced,cardio,3,5,21.2,25.9,dumbbells,legs,40
+Glute Bridge - Intermediate,strength,2,10,21.6,25.0,gym,core,50
+Hip Thrusts - Advanced,cardio,3,20,20.7,24.4,dumbbells,full body,120
+Lunges - Beginner,strength,1,15,20.2,23.7,resistance band,arms,60
+Tricep Dips - Intermediate,strength,2,15,22.0,26.3,dumbbells,arms,105
+V-Ups - Intermediate,cardio,2,15,20.7,25.1,dumbbells,chest,75
+Downward Dog - Beginner,cardio,1,10,20.4,23.8,resistance band,shoulders,70
+Overhead Press - Beginner,cardio,1,5,21.5,25.6,none,full body,20
+Squats - Intermediate,strength,2,10,21.3,25.1,gym,chest,60
+Squats - Advanced,cardio,3,5,20.5,24.4,none,back,40
+Plank - Beginner,strength,1,15,20.7,24.0,dumbbells,full body,105
+Plank - Advanced,cardio,3,20,21.6,25.9,gym,shoulders,120
+Tricep Dips - Advanced,flexibility,3,10,21.9,25.7,resistance band,chest,70
+Superman - Intermediate,cardio,2,20,21.6,24.9,none,core,140
+Flutter Kicks - Beginner,flexibility,1,20,21.3,26.2,gym,core,100
+Lateral Raises - Intermediate,flexibility,2,5,21.2,24.3,none,core,35
+Box Jumps - Intermediate,flexibility,2,20,22.0,25.5,resistance band,back,120
+Leg Raises - Beginner,cardio,1,10,21.7,25.0,gym,arms,80
+Russian Twists - Intermediate,flexibility,2,20,20.4,24.6,dumbbells,chest,80
+Leg Raises - Intermediate,cardio,2,15,21.2,25.2,resistance band,legs,60
+Tricep Dips - Beginner,flexibility,1,15,21.6,24.7,resistance band,legs,90
+Squats - Intermediate,cardio,2,5,21.3,25.2,resistance band,chest,40
+Child's Pose - Advanced,strength,3,15,21.6,24.6,resistance band,chest,105
+V-Ups - Intermediate,flexibility,2,20,20.6,24.5,gym,back,160
+Bench Press - Beginner,strength,1,20,20.6,24.7,none,back,120
+V-Ups - Advanced,flexibility,3,5,20.1,23.2,none,core,20
+Lateral Raises - Beginner,strength,1,10,20.6,23.8,dumbbells,full body,60
+Child's Pose - Intermediate,cardio,2,20,21.7,25.2,resistance band,arms,140
+Crunches - Intermediate,strength,2,10,20.7,24.3,resistance band,shoulders,70
+Resistance Band Rows - Beginner,flexibility,1,20,21.2,24.5,gym,chest,80
+Lateral Raises - Beginner,cardio,1,15,20.3,24.4,gym,legs,75
+Child's Pose - Beginner,flexibility,1,20,21.7,26.4,resistance band,core,80
+Downward Dog - Intermediate,flexibility,2,15,22.0,25.2,resistance band,full body,75
+Plank Jacks - Beginner,strength,1,10,21.8,26.8,resistance band,shoulders,40
+Pull Ups - Intermediate,strength,2,10,21.1,26.0,none,legs,80
+Leg Raises - Advanced,cardio,3,15,20.7,25.0,none,chest,75
+Side Plank - Beginner,flexibility,1,5,20.7,24.6,resistance band,full body,35
+Superman - Intermediate,strength,2,5,21.5,25.2,gym,back,40
+Calf Raises - Advanced,cardio,3,15,20.2,23.9,dumbbells,legs,105
+Child's Pose - Beginner,flexibility,1,20,21.8,26.5,resistance band,core,140
+High Knees - Beginner,flexibility,1,10,20.5,24.5,gym,core,60
+Jump Rope - Intermediate,strength,2,15,20.3,23.6,dumbbells,arms,60
+Bicep Curls - Intermediate,flexibility,2,10,20.3,24.1,gym,chest,40
+Sumo Squats - Advanced,cardio,3,5,20.8,24.8,none,arms,40
+Child's Pose - Intermediate,strength,2,20,21.7,26.2,resistance band,legs,160
+Glute Bridge - Advanced,cardio,3,10,21.4,26.2,none,shoulders,70
+Burpees - Beginner,flexibility,1,15,20.5,25.1,none,chest,60
+Sumo Squats - Beginner,cardio,1,15,21.2,24.3,dumbbells,legs,75
+Plank Jacks - Beginner,strength,1,20,20.7,24.7,resistance band,shoulders,120
+Pull Ups - Beginner,strength,1,5,20.6,24.1,gym,shoulders,25
+Mountain Climbers - Advanced,cardio,3,15,22.0,26.3,gym,chest,105
+V-Ups - Advanced,cardio,3,15,20.0,23.7,resistance band,chest,120
+Sumo Squats - Advanced,strength,3,5,20.6,24.0,none,core,25
+Pull Ups - Intermediate,strength,2,10,21.3,25.0,dumbbells,chest,80
+Child's Pose - Beginner,cardio,1,15,20.4,24.7,none,back,60
+Chest Fly - Beginner,strength,1,15,21.0,25.0,dumbbells,back,75
+Deadlifts - Intermediate,flexibility,2,15,20.8,25.6,gym,core,120
+Jump Rope - Beginner,flexibility,1,20,20.1,23.9,resistance band,back,80
+Bear Crawl - Intermediate,cardio,2,15,20.1,23.6,dumbbells,core,120
+Cat-Cow Stretch - Advanced,cardio,3,5,20.3,23.9,resistance band,arms,35
+Plank - Intermediate,cardio,2,5,21.8,26.6,none,arms,35
+Sumo Squats - Advanced,flexibility,3,20,20.4,25.4,resistance band,legs,120
+Box Jumps - Advanced,strength,3,10,21.3,24.9,gym,core,40
+Donkey Kicks - Intermediate,flexibility,2,5,21.0,25.8,dumbbells,legs,25
+Wall Sit - Intermediate,cardio,2,15,21.2,24.6,dumbbells,core,120
+Pull Ups - Beginner,flexibility,1,10,21.8,26.0,gym,back,80
+Bear Crawl - Advanced,flexibility,3,5,20.9,25.2,gym,legs,40
+Bird Dog - Beginner,flexibility,1,10,20.2,23.9,dumbbells,core,80
+Reverse Crunches - Advanced,strength,3,15,21.1,25.3,resistance band,core,120
+Crunches - Beginner,strength,1,15,21.1,26.0,dumbbells,legs,60
+Sumo Squats - Intermediate,flexibility,2,10,21.3,24.4,none,arms,50
+Deadlifts - Advanced,cardio,3,5,21.8,26.5,dumbbells,shoulders,35
+Sit Ups - Beginner,flexibility,1,20,20.8,24.9,gym,back,140
+Russian Twists - Beginner,cardio,1,10,21.7,24.8,dumbbells,arms,70
+Side Lunges - Intermediate,cardio,2,15,20.8,25.4,none,arms,75
+Reverse Crunches - Beginner,flexibility,1,5,20.7,23.9,none,full body,30
+Lunges - Intermediate,strength,2,5,21.7,25.0,resistance band,shoulders,30
+Squats - Intermediate,strength,2,20,21.3,26.1,dumbbells,back,140
+Sit Ups - Intermediate,cardio,2,15,21.5,24.6,none,back,60
+Hammer Curls - Advanced,flexibility,3,10,20.4,25.2,resistance band,arms,40
+Flutter Kicks - Beginner,strength,1,15,20.5,24.5,resistance band,arms,75
+Donkey Kicks - Beginner,strength,1,5,20.6,25.6,gym,chest,40
+Front Raises - Beginner,strength,1,10,21.0,24.9,resistance band,full body,70
+Russian Twists - Advanced,cardio,3,15,20.2,25.2,none,arms,60
+Child's Pose - Advanced,flexibility,3,20,21.0,25.7,resistance band,full body,160
+Plank - Intermediate,flexibility,2,10,20.5,25.0,gym,legs,40
+Box Jumps - Intermediate,strength,2,10,20.6,24.0,none,full body,80
+Fire Hydrants - Intermediate,strength,2,5,21.6,25.0,resistance band,legs,20
+Box Jumps - Intermediate,flexibility,2,10,21.6,26.1,dumbbells,shoulders,50
+Donkey Kicks - Beginner,strength,1,5,20.7,24.9,dumbbells,core,40
+Wall Sit - Beginner,flexibility,1,10,21.0,24.4,dumbbells,back,80
+Plank Jacks - Advanced,strength,3,5,20.6,25.2,none,arms,20
+Push Ups - Advanced,flexibility,3,20,21.8,26.7,none,arms,140
+Toe Touches - Intermediate,strength,2,10,20.3,23.6,dumbbells,core,50
+Superman - Beginner,strength,1,20,20.2,24.1,dumbbells,core,120
+Sit Ups - Intermediate,flexibility,2,15,20.5,24.5,dumbbells,arms,105
+Bench Press - Advanced,cardio,3,10,21.3,26.2,resistance band,arms,70
+Bird Dog - Beginner,flexibility,1,10,21.9,26.4,resistance band,shoulders,70
+Box Jumps - Beginner,flexibility,1,5,20.3,23.6,none,shoulders,40
+Deadlifts - Intermediate,strength,2,20,20.9,24.1,none,shoulders,80
+Reverse Crunches - Advanced,strength,3,5,20.8,24.4,none,core,40
+Pull Ups - Intermediate,flexibility,2,10,20.4,23.5,gym,core,80
+Crunches - Beginner,strength,1,15,21.9,25.0,resistance band,legs,90
+Skaters - Beginner,strength,1,5,21.6,25.9,gym,full body,40
+Jumping Jacks - Intermediate,cardio,2,10,20.4,24.6,none,chest,60
+Fire Hydrants - Intermediate,cardio,2,15,20.6,25.5,none,core,75
+Bench Press - Beginner,flexibility,1,10,21.5,25.7,resistance band,full body,80
+Side Lunges - Beginner,flexibility,1,10,22.0,26.5,resistance band,arms,50
+Superman - Intermediate,cardio,2,10,21.6,25.0,dumbbells,full body,50
+Glute Bridge - Beginner,flexibility,1,15,21.9,26.6,resistance band,shoulders,90
+Plank Jacks - Intermediate,strength,2,10,22.0,25.4,none,legs,60
+Deadlifts - Beginner,flexibility,1,15,21.4,25.1,dumbbells,shoulders,105
+Superman - Advanced,flexibility,3,15,21.2,26.0,gym,back,75
+Fire Hydrants - Advanced,strength,3,10,20.6,24.9,gym,chest,70
+Push Ups - Advanced,flexibility,3,15,20.8,24.5,resistance band,core,75
+Overhead Press - Beginner,strength,1,20,21.2,24.3,gym,back,160
+Deadlifts - Advanced,cardio,3,10,21.3,25.3,gym,shoulders,60
+Leg Raises - Intermediate,cardio,2,5,21.1,25.4,none,back,35
+Windshield Wipers - Intermediate,flexibility,2,15,21.4,25.8,none,back,90
+Windshield Wipers - Intermediate,strength,2,10,20.4,23.7,resistance band,arms,40
+Bench Press - Intermediate,flexibility,2,20,21.1,24.2,resistance band,chest,80
+Cat-Cow Stretch - Beginner,cardio,1,5,21.2,25.5,dumbbells,shoulders,25
+Hammer Curls - Advanced,strength,3,5,21.1,25.8,dumbbells,legs,30
+Superman - Advanced,cardio,3,5,21.5,26.3,gym,core,40
+Wall Sit - Intermediate,strength,2,20,21.5,26.0,dumbbells,shoulders,100
+Butt Kicks - Advanced,strength,3,5,21.7,25.3,resistance band,legs,40
+Side Plank - Intermediate,strength,2,10,20.1,24.1,resistance band,chest,50
+Sumo Squats - Intermediate,cardio,2,20,21.7,25.0,resistance band,back,80
+Chest Fly - Advanced,flexibility,3,10,20.9,24.6,gym,arms,40
+Bicep Curls - Intermediate,strength,2,10,21.8,26.5,gym,arms,50
+Crunches - Beginner,strength,1,15,20.3,25.0,dumbbells,arms,90
+Tricep Dips - Intermediate,strength,2,15,20.3,24.1,gym,full body,60
+Jump Rope - Beginner,cardio,1,5,21.0,25.6,dumbbells,back,20
+Bird Dog - Intermediate,flexibility,2,5,20.6,24.8,gym,shoulders,30
+Bear Crawl - Intermediate,cardio,2,5,20.8,23.9,gym,chest,35
+Windshield Wipers - Beginner,strength,1,15,21.1,25.2,none,full body,75
+Wall Sit - Beginner,cardio,1,20,21.2,25.8,none,core,100
+Tricep Dips - Advanced,strength,3,15,21.9,26.8,dumbbells,full body,120
+Hip Thrusts - Beginner,strength,1,5,20.1,23.6,resistance band,back,20
+Bicep Curls - Advanced,cardio,3,15,20.1,24.5,resistance band,full body,60
+Reverse Crunches - Advanced,strength,3,15,21.3,24.3,resistance band,back,90
+Bench Press - Beginner,cardio,1,5,21.3,25.2,dumbbells,back,30
+Push Ups - Beginner,flexibility,1,10,20.8,24.7,dumbbells,back,80
+Lunges - Advanced,flexibility,3,15,21.5,25.8,dumbbells,shoulders,60
+High Knees - Advanced,flexibility,3,5,21.1,25.5,resistance band,arms,25
+Lateral Raises - Advanced,strength,3,10,21.3,24.9,gym,legs,40
+Fire Hydrants - Advanced,cardio,3,20,20.1,23.9,dumbbells,full body,100
+Donkey Kicks - Intermediate,strength,2,10,21.9,26.9,none,back,70
+Chest Fly - Beginner,cardio,1,5,21.9,26.4,none,back,25
+Leg Raises - Intermediate,strength,2,15,20.7,24.7,resistance band,back,60
+Toe Touches - Intermediate,flexibility,2,10,20.8,24.4,resistance band,full body,70
+Sit Ups - Beginner,cardio,1,20,20.4,24.2,none,core,140
+Resistance Band Rows - Advanced,flexibility,3,10,20.1,23.6,gym,chest,60
+Burpees - Intermediate,strength,2,10,21.5,25.1,resistance band,shoulders,40
+Bicycle Crunches - Advanced,cardio,3,20,20.3,24.8,gym,legs,80
+Bicep Curls - Beginner,cardio,1,10,20.5,23.9,dumbbells,chest,40
+Chest Fly - Intermediate,flexibility,2,10,20.3,24.8,dumbbells,chest,70
+Spiderman Plank - Beginner,flexibility,1,10,21.3,25.7,none,chest,60
+Side Plank - Advanced,flexibility,3,15,20.3,23.5,resistance band,arms,90
+Front Raises - Beginner,flexibility,1,10,21.2,25.3,gym,shoulders,70
+Chest Fly - Intermediate,flexibility,2,10,20.4,24.5,resistance band,core,50
+Arnold Press - Beginner,flexibility,1,10,21.9,25.3,gym,full body,60
+Glute Bridge - Beginner,cardio,1,10,20.9,24.6,resistance band,core,50
+Pull Ups - Intermediate,flexibility,2,5,20.1,24.9,dumbbells,back,40
+Downward Dog - Beginner,strength,1,15,21.4,26.1,gym,legs,60
+Mountain Climbers - Beginner,cardio,1,15,21.6,26.0,none,back,60
+Toe Touches - Intermediate,cardio,2,10,21.3,25.2,dumbbells,back,80
+Bird Dog - Beginner,flexibility,1,20,21.9,25.4,none,shoulders,100
+Russian Twists - Intermediate,flexibility,2,10,20.2,24.8,resistance band,arms,80
+Plank Jacks - Advanced,cardio,3,10,21.8,26.4,gym,chest,80
+Cat-Cow Stretch - Beginner,strength,1,5,20.3,24.9,none,chest,30
+Step Ups - Beginner,flexibility,1,5,20.6,25.3,gym,full body,35
+Squats - Beginner,strength,1,10,21.7,26.1,resistance band,back,60
+Front Raises - Intermediate,flexibility,2,5,21.8,26.8,resistance band,chest,30
+Overhead Press - Advanced,strength,3,5,20.1,23.6,resistance band,arms,35
+Bird Dog - Intermediate,strength,2,20,20.2,25.0,dumbbells,arms,140
+Bicep Curls - Intermediate,strength,2,15,20.1,25.0,none,arms,90
+Downward Dog - Beginner,strength,1,5,21.6,26.4,gym,back,35
+Flutter Kicks - Intermediate,cardio,2,5,20.4,24.3,resistance band,back,30
+Plank - Advanced,flexibility,3,10,20.3,25.2,resistance band,arms,70
+Downward Dog - Beginner,cardio,1,10,20.3,23.6,resistance band,back,50
+Resistance Band Rows - Beginner,cardio,1,10,20.8,25.3,resistance band,back,60
+Lateral Raises - Advanced,cardio,3,20,20.3,24.2,gym,back,80
+Cat-Cow Stretch - Advanced,cardio,3,5,20.4,23.8,dumbbells,shoulders,25
+Bicycle Crunches - Intermediate,flexibility,2,20,20.2,24.4,none,shoulders,80
+Bear Crawl - Advanced,cardio,3,15,21.7,26.4,gym,legs,75
+Plank Jacks - Advanced,cardio,3,15,21.0,24.2,dumbbells,shoulders,120
+Chest Fly - Advanced,cardio,3,15,20.3,24.2,gym,shoulders,90
+Crunches - Beginner,flexibility,1,20,20.4,24.6,none,full body,120
+Inchworm - Advanced,cardio,3,10,21.9,25.8,dumbbells,arms,70
+Fire Hydrants - Beginner,strength,1,15,21.4,24.5,dumbbells,chest,120
+Hip Thrusts - Intermediate,strength,2,15,20.1,24.6,none,core,60
+High Knees - Beginner,flexibility,1,20,20.2,23.4,gym,back,100
+Side Lunges - Intermediate,flexibility,2,15,21.6,24.7,none,shoulders,75
+Child's Pose - Intermediate,cardio,2,20,21.7,26.2,resistance band,legs,80
+Bird Dog - Intermediate,strength,2,10,20.6,24.1,gym,arms,80
+Tricep Dips - Advanced,strength,3,15,20.3,24.4,gym,back,90
+Bicep Curls - Beginner,strength,1,15,20.2,24.9,dumbbells,full body,90
+Crunches - Intermediate,flexibility,2,15,20.8,25.5,none,full body,120
+Lunges - Advanced,strength,3,20,21.5,24.6,dumbbells,back,80
+Chest Fly - Beginner,strength,1,5,20.1,23.2,resistance band,chest,35
+Deadlifts - Intermediate,flexibility,2,5,20.0,25.0,none,arms,25
+Windshield Wipers - Beginner,strength,1,10,20.7,24.6,resistance band,core,40
+Chest Fly - Advanced,flexibility,3,20,20.2,24.1,dumbbells,shoulders,160
+Front Raises - Advanced,strength,3,5,21.8,25.6,dumbbells,core,25
+High Knees - Intermediate,flexibility,2,20,21.9,25.9,none,core,120
+Pull Ups - Advanced,strength,3,20,20.1,25.0,none,shoulders,120
+Hip Thrusts - Beginner,strength,1,10,21.1,25.5,resistance band,back,80
+High Knees - Intermediate,strength,2,5,21.5,25.6,resistance band,legs,35
+Child's Pose - Intermediate,flexibility,2,20,21.1,24.5,gym,shoulders,120
+Calf Raises - Advanced,flexibility,3,5,21.4,26.2,gym,arms,20
+Wall Sit - Beginner,cardio,1,15,21.5,26.3,gym,full body,90
+Deadlifts - Beginner,flexibility,1,15,20.8,24.9,none,shoulders,105
+Box Jumps - Advanced,flexibility,3,10,21.0,25.8,dumbbells,legs,80
+Cat-Cow Stretch - Advanced,cardio,3,20,20.9,24.7,gym,core,100
+Donkey Kicks - Intermediate,cardio,2,20,20.0,24.5,dumbbells,legs,120
+Arnold Press - Beginner,strength,1,20,20.7,24.6,resistance band,legs,120
+Deadlifts - Beginner,flexibility,1,20,20.5,25.4,gym,legs,160
+Push Ups - Advanced,cardio,3,10,20.7,24.7,none,core,80
+Sumo Squats - Intermediate,cardio,2,10,20.1,24.4,dumbbells,back,60
+Inchworm - Beginner,flexibility,1,15,20.9,25.1,gym,legs,90
+Donkey Kicks - Intermediate,flexibility,2,20,21.2,25.1,gym,chest,80
+Push Ups - Intermediate,flexibility,2,5,20.8,24.8,dumbbells,full body,25
+Pull Ups - Advanced,cardio,3,10,20.3,24.7,gym,arms,60
+Hammer Curls - Beginner,flexibility,1,15,20.1,24.9,resistance band,shoulders,90
+Mountain Climbers - Advanced,flexibility,3,20,21.8,26.5,resistance band,core,140
+Calf Raises - Beginner,cardio,1,20,20.7,24.9,none,arms,120
+Resistance Band Rows - Intermediate,flexibility,2,10,21.1,24.3,resistance band,shoulders,40
+Bird Dog - Beginner,strength,1,10,20.5,24.2,dumbbells,legs,60
+High Knees - Advanced,cardio,3,10,20.7,25.4,gym,back,50
+Resistance Band Rows - Beginner,flexibility,1,20,21.0,25.0,resistance band,arms,80
+Leg Raises - Advanced,cardio,3,10,21.2,25.9,none,chest,70
+Plank - Intermediate,strength,2,5,21.4,25.3,dumbbells,shoulders,20
+Leg Raises - Intermediate,cardio,2,10,20.8,25.0,none,arms,70
+Bench Press - Beginner,flexibility,1,15,21.2,25.9,resistance band,arms,90
+Bear Crawl - Beginner,cardio,1,15,21.6,25.1,resistance band,full body,75
+Spiderman Plank - Advanced,flexibility,3,10,21.6,24.6,resistance band,back,70
+Hip Thrusts - Beginner,cardio,1,10,21.5,25.2,dumbbells,back,50
+Bicycle Crunches - Advanced,strength,3,10,20.2,25.1,gym,arms,70
+Step Ups - Advanced,flexibility,3,15,21.7,25.4,resistance band,core,75
+Step Ups - Intermediate,cardio,2,15,21.2,25.6,gym,chest,75
+Calf Raises - Advanced,strength,3,10,20.8,25.2,dumbbells,shoulders,40
+Fire Hydrants - Intermediate,strength,2,20,21.4,26.2,resistance band,full body,100
+Lateral Raises - Advanced,cardio,3,5,20.7,24.8,none,core,25
+V-Ups - Beginner,flexibility,1,10,21.2,24.9,none,chest,40
+Cat-Cow Stretch - Advanced,flexibility,3,5,21.2,25.4,resistance band,core,30
+Side Plank - Beginner,strength,1,10,20.5,24.5,gym,legs,70
+High Knees - Intermediate,flexibility,2,10,20.4,24.9,dumbbells,core,40
+Bear Crawl - Beginner,cardio,1,5,20.2,24.0,resistance band,full body,35
+Lateral Raises - Beginner,flexibility,1,15,21.1,24.9,dumbbells,shoulders,60
+Child's Pose - Intermediate,cardio,2,10,21.6,25.2,none,legs,40
+Box Jumps - Advanced,flexibility,3,20,20.7,24.6,none,arms,100
+Chest Fly - Intermediate,strength,2,20,20.4,23.7,gym,core,160
+V-Ups - Advanced,strength,3,15,20.5,23.7,none,core,90
+V-Ups - Intermediate,cardio,2,5,20.2,24.1,gym,arms,35
+Spiderman Plank - Advanced,strength,3,20,20.2,23.5,resistance band,legs,100
+Downward Dog - Intermediate,strength,2,15,21.7,25.1,resistance band,chest,120
+Step Ups - Intermediate,cardio,2,15,20.9,25.5,gym,core,120
+Lateral Raises - Advanced,cardio,3,10,21.1,24.8,gym,arms,80
+Crunches - Beginner,flexibility,1,5,21.1,24.6,gym,back,25
+Glute Bridge - Intermediate,cardio,2,15,21.8,25.0,dumbbells,back,105
+Chest Fly - Advanced,flexibility,3,5,21.5,25.9,gym,legs,35
+Child's Pose - Intermediate,cardio,2,20,20.8,25.7,gym,full body,120
+Toe Touches - Advanced,strength,3,5,20.6,25.1,gym,chest,25
+Hip Thrusts - Advanced,strength,3,20,21.2,25.6,dumbbells,arms,160
+Crunches - Intermediate,flexibility,2,15,21.6,26.2,gym,chest,120
+Reverse Crunches - Beginner,strength,1,5,20.3,23.3,dumbbells,shoulders,30
+Plank - Intermediate,flexibility,2,5,21.4,25.1,resistance band,chest,30
+Jump Rope - Beginner,strength,1,20,21.1,25.5,none,shoulders,80
+Bicycle Crunches - Intermediate,flexibility,2,10,21.9,26.5,gym,back,80
+Inchworm - Beginner,flexibility,1,15,21.2,25.1,resistance band,full body,105
+Lateral Raises - Beginner,strength,1,5,21.5,24.9,dumbbells,chest,25
+Bicep Curls - Beginner,cardio,1,15,21.7,25.9,resistance band,shoulders,90
+Calf Raises - Intermediate,cardio,2,10,21.9,25.7,gym,chest,50
+Plank Jacks - Beginner,cardio,1,5,21.9,25.6,dumbbells,shoulders,20
+V-Ups - Advanced,flexibility,3,15,20.8,25.5,none,chest,120
+Windshield Wipers - Beginner,flexibility,1,5,21.5,25.6,gym,chest,30
+Overhead Press - Advanced,strength,3,20,21.1,26.1,gym,legs,80
+Step Ups - Beginner,flexibility,1,20,20.7,25.3,resistance band,legs,100
+Butt Kicks - Beginner,cardio,1,10,21.5,24.9,resistance band,shoulders,60
+Tricep Dips - Advanced,flexibility,3,20,21.2,24.8,dumbbells,back,140
+Mountain Climbers - Advanced,cardio,3,20,21.7,26.6,dumbbells,arms,120
+Overhead Press - Beginner,strength,1,5,20.4,24.3,resistance band,core,20
+Jump Rope - Beginner,strength,1,15,20.7,25.6,gym,arms,120
+Calf Raises - Beginner,flexibility,1,20,20.6,24.6,dumbbells,core,160
+Chest Fly - Advanced,flexibility,3,5,22.0,26.0,none,legs,25
+Flutter Kicks - Beginner,flexibility,1,5,21.8,26.1,resistance band,shoulders,40
+Bicep Curls - Advanced,cardio,3,20,20.6,25.2,gym,core,140
+Tricep Dips - Beginner,cardio,1,10,21.1,24.4,dumbbells,core,60
+Step Ups - Beginner,strength,1,10,21.1,25.2,none,full body,50
+Glute Bridge - Intermediate,cardio,2,10,21.6,25.7,none,chest,80
