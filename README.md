@@ -1,5 +1,5 @@
 
-# Fit-Track – Weekly Meal and Workout Planner
+# Fit-Track 
 
 ## About the Project
 Fit-Track is a web-based meal and workout planner developed as an academic team project. It helps users generate personalized weekly meal and workout routines based on their personal information, fitness goals and available workout equipment.
